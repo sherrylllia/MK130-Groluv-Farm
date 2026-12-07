@@ -48,6 +48,7 @@
   /* ---------- Mobile nav ---------- */
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.getElementById("site-nav");
+  if (toggle && nav) {
   toggle.addEventListener("click", () => {
     const open = toggle.getAttribute("aria-expanded") === "true";
     toggle.setAttribute("aria-expanded", String(!open));
@@ -57,8 +58,10 @@
     toggle.setAttribute("aria-expanded", "false");
     nav.classList.remove("open");
   }));
+  }
 
   /* ---------- Valentine's countdown (orders close Feb 11, 2027, end of day PT) ---------- */
+  if (document.getElementById("countdown")) {
   const close = new Date("2027-02-11T23:59:00-08:00").getTime();
   const out = {
     d: document.querySelector('[data-cd="d"]'),
@@ -78,9 +81,11 @@
   }
   tick();
   setInterval(tick, 30000);
+  }
 
   /* ---------- Build your bunch: live price ---------- */
   const form = document.getElementById("order-form");
+  if (form) {
   const stems = document.getElementById("stems");
   const date = document.getElementById("date");
   const pickup = document.getElementById("pickup");
@@ -153,6 +158,7 @@
     msg.innerHTML = `Concept demo: no order was placed. Real pre-orders are on <a href="https://www.groluvfarm.com/" target="_blank" rel="noopener">groluvfarm.com</a>.`;
     msg.classList.add("ok");
   });
+  }
 
   /* ---------- Email sign-up forms (demo) ---------- */
   document.querySelectorAll("form[data-signup]").forEach((f) => {
@@ -180,6 +186,7 @@
   const seen = (k) => { try { return store && store.getItem(k) === "1"; } catch { return false; } };
   function remember(k) { try { store && store.setItem(k, "1"); } catch { /* storage blocked */ } }
   let lastFocus = null;
+  if (popup) {
 
   function openPopup() {
     if (seen("groluv-popup") || seen("groluv-joined")) return;
@@ -206,10 +213,11 @@
     }
   }
   addEventListener("scroll", onScroll, { passive: true });
+  }
 
   /* ---------- Map tabs ---------- */
   const map = document.getElementById("map");
-  document.querySelectorAll(".tabs [role=tab]").forEach((tab, i, all) => {
+  if (map) document.querySelectorAll(".tabs [role=tab]").forEach((tab, i, all) => {
     tab.addEventListener("click", () => {
       all.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
       map.src = "https://maps.google.com/maps?q=" + encodeURIComponent(tab.dataset.map) + "&z=15&output=embed";

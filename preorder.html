@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build Your Own Bunch · Pre-order · Groluv Farm (Concept Redesign)</title>
+  <meta name="description" content="Build your own bunch of fresh-cut flowers from Groluv Farm in Elk Grove. From $3 a stem; pre-order 48 hours ahead for market or farm pickup.">
+  <meta name="theme-color" content="#5C2340">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="concept-bar" role="note">
+    Student concept redesign for MKTG 130 · not the official Groluv Farm site ·
+    <a href="https://www.groluvfarm.com/" target="_blank" rel="noopener">visit groluvfarm.com</a>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="Groluv Farm, back to top">
+        <span class="logo-mark" data-bloom="mini" aria-hidden="true"></span>
+        <span>Groluv Farm</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="valentines.html">Valentine’s</a>
+        <a href="preorder.html" aria-current="page">Build a bunch</a>
+        <a href="index.html#story">Our story</a>
+        <a href="index.html#visit">Visit</a>
+        <a class="btn btn-small" href="preorder.html">Pre-order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Build your own bunch</span></nav>
+    <!-- BUILD YOUR BUNCH: live price with the real stem pricing -->
+    <section class="build page-top" id="build" aria-labelledby="build-title">
+      <div class="wrap build-grid">
+        <div>
+          <p class="eyebrow">Pre-order · pickup only</p>
+          <h2 id="build-title">Build your own bunch</h2>
+          <p>Choose how many stems you want and where you’ll pick them up. We cut them the night before.</p>
+          <table class="price-table">
+            <caption class="sr-only">Stem prices</caption>
+            <thead><tr><th scope="col">Stems</th><th scope="col">Card</th><th scope="col">Cash</th></tr></thead>
+            <tbody>
+              <tr><td>1–5</td><td>$3.00 each</td><td>$2.75 each</td></tr>
+              <tr><td>6 or more</td><td>$2.75 each</td><td>$2.50 each</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <form class="order-card" id="order-form" novalidate>
+          <div class="field">
+            <label for="stems">Number of stems</label>
+            <div class="stepper">
+              <button type="button" data-step="-1" aria-label="Fewer stems">−</button>
+              <input id="stems" name="stems" type="number" inputmode="numeric" min="1" max="60" value="12">
+              <button type="button" data-step="1" aria-label="More stems">+</button>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>Pay with</legend>
+            <div class="segmented">
+              <label><input type="radio" name="pay" value="card" checked><span>Card</span></label>
+              <label><input type="radio" name="pay" value="cash"><span>Cash</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="pickup">Pickup</label>
+            <select id="pickup" name="pickup">
+              <option value="sat">Midtown market · Saturday</option>
+              <option value="sun">Central Sacramento market · Sunday</option>
+              <option value="farm">Farm pickup · Wed–Fri (Mar–Nov)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="date">Pickup date</label>
+            <input id="date" name="date" type="date" required aria-describedby="date-hint">
+            <small id="date-hint" class="hint">At least 48 hours from now.</small>
+          </div>
+
+          <div class="total" aria-live="polite">
+            <span>Estimated total</span>
+            <strong id="total">$33.00</strong>
+            <small id="per-stem">12 stems × $2.75</small>
+          </div>
+
+          <button class="btn btn-block" type="submit">Request pre-order</button>
+          <p class="form-msg" id="order-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <h2 id="faq-title" class="center">Before you order</h2>
+        <details open><summary>Where do I pick up?</summary><p>Saturdays at the Midtown Farmers Market (20th &amp; K St, 8am–1pm), Sundays at the Central Sacramento market (8th &amp; W St, 8am–12pm), or at the farm in Elk Grove Wed–Fri, 4:30–6:30pm (March–November).</p></details>
+        <details><summary>Do you deliver?</summary><p>Not yet. All orders are pickup only.</p></details>
+        <details><summary>How far ahead should I order?</summary><p>At least 48 hours, so we can cut your stems the night before.</p></details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="logo light"><span class="logo-mark" data-bloom="mini" aria-hidden="true"></span><span>Groluv Farm</span></p>
+        <p>Family flower farm · Elk Grove, CA</p>
+        <p><a href="https://www.instagram.com/groluv/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/groluvfarm/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.groluvfarm.com/" target="_blank" rel="noopener">groluvfarm.com</a></p>
+      </div>
+      <p class="disclaimer">Student concept redesign by Hsuan-Ling Liang for MKTG 130, Sacramento State, Fall 2026. Not affiliated with or the official website of Groluv Farm. Forms on this page are demos and send no data.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

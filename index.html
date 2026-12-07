@@ -22,7 +22,7 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="#top" aria-label="Groluv Farm, back to top">
+      <a class="logo" href="index.html" aria-label="Groluv Farm, back to top">
         <span class="logo-mark" data-bloom="mini" aria-hidden="true"></span>
         <span>Groluv Farm</span>
       </a>
@@ -30,11 +30,11 @@
         <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Main">
-        <a href="#valentines">Valentine’s</a>
-        <a href="#build">Build a bunch</a>
-        <a href="#story">Our story</a>
-        <a href="#visit">Visit</a>
-        <a class="btn btn-small" href="#build">Pre-order</a>
+        <a href="valentines.html">Valentine’s</a>
+        <a href="preorder.html">Build a bunch</a>
+        <a href="index.html#story">Our story</a>
+        <a href="index.html#visit">Visit</a>
+        <a class="btn btn-small" href="preorder.html">Pre-order</a>
       </nav>
     </div>
   </header>
@@ -48,8 +48,8 @@
           <h1>Cut last night,<br><em>yours this morning.</em></h1>
           <p class="lede">Seasonal stems, harvested the night before market and hand-tied that morning. Pre-order 48 hours ahead and pick up at the market or the farm.</p>
           <div class="hero-actions">
-            <a class="btn" href="#build">Pre-order a bunch</a>
-            <a class="btn btn-ghost" href="#visit">Find us this weekend</a>
+            <a class="btn" href="preorder.html">Pre-order a bunch</a>
+            <a class="btn btn-ghost" href="valentines.html">See the Valentine’s drop</a>
           </div>
         </div>
         <figure class="hero-art photo" data-photo="images/hero.jpg" aria-label="Fresh dahlias and zinnias">
@@ -71,93 +71,23 @@
       </div>
     </section>
 
-    <!-- VALENTINE'S DROP (Tactic 2) -->
-    <section class="valentines" id="valentines" aria-labelledby="val-title">
-      <div class="wrap val-grid">
-        <div>
-          <p class="eyebrow light">Limited Valentine’s drop · concept offer</p>
-          <h2 id="val-title">The “You Are Loved” bunch</h2>
-          <p>Wrapped in our kraft paper, stamped <em>You Are Loved</em>. Grown twenty minutes away, for the people you love, or for yourself. Only a small run, so pre-order early.</p>
-          <ol class="val-steps">
-            <li><span>Feb 1</span>Early access for email subscribers</li>
-            <li><span>Feb 3</span>Open to everyone</li>
-            <li><span>Feb 11</span>Orders close</li>
-            <li><span>Feb 13–14</span>Pickup at both markets</li>
-          </ol>
-          <a class="btn btn-light" href="#join">Get 48-hour early access</a>
-        </div>
-        <div class="countdown-card">
-          <p class="cd-label" id="cd-label">Orders close in</p>
-          <div class="countdown" id="countdown" aria-live="polite">
-            <div><b data-cd="d">--</b><small>days</small></div>
-            <div><b data-cd="h">--</b><small>hours</small></div>
-            <div><b data-cd="m">--</b><small>min</small></div>
-          </div>
-          <p class="cd-note">Pickup Sat Feb 13 (Midtown) or Sun Feb 14 (Central)</p>
-          <span class="cd-bloom" data-bloom="dahlia" style="--s:1; --c1:#C9708A; --c2:#F3C7D3" aria-hidden="true"></span>
-        </div>
-      </div>
-    </section>
-
-    <!-- BUILD YOUR BUNCH: live price with the real stem pricing -->
-    <section class="build" id="build" aria-labelledby="build-title">
-      <div class="wrap build-grid">
-        <div>
+    <!-- Two CTAs, each to its own page -->
+    <section class="cta-cards" aria-label="Order options">
+      <div class="wrap cta-grid">
+        <a class="cta-card cta-dark" href="valentines.html">
+          <span class="cta-bloom" data-bloom="dahlia" style="--s:1; --c1:#C9708A; --c2:#F3C7D3" aria-hidden="true"></span>
+          <p class="eyebrow light">Limited drop · Feb 13–14</p>
+          <h2>The “You Are Loved” Valentine’s bunch</h2>
+          <p>A small run, wrapped in our stamped kraft paper. Email subscribers get 48 hours of early access.</p>
+          <span class="btn btn-light">See the Valentine’s drop →</span>
+        </a>
+        <a class="cta-card" href="preorder.html">
+          <span class="cta-bloom" data-bloom="dahlia" style="--s:1; --c1:#6F8F72; --c2:#B7CDB2" aria-hidden="true"></span>
           <p class="eyebrow">Pre-order · pickup only</p>
-          <h2 id="build-title">Build your own bunch</h2>
-          <p>Choose how many stems you want and where you’ll pick them up. We cut them the night before.</p>
-          <table class="price-table">
-            <caption class="sr-only">Stem prices</caption>
-            <thead><tr><th scope="col">Stems</th><th scope="col">Card</th><th scope="col">Cash</th></tr></thead>
-            <tbody>
-              <tr><td>1–5</td><td>$3.00 each</td><td>$2.75 each</td></tr>
-              <tr><td>6 or more</td><td>$2.75 each</td><td>$2.50 each</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <form class="order-card" id="order-form" novalidate>
-          <div class="field">
-            <label for="stems">Number of stems</label>
-            <div class="stepper">
-              <button type="button" data-step="-1" aria-label="Fewer stems">−</button>
-              <input id="stems" name="stems" type="number" inputmode="numeric" min="1" max="60" value="12">
-              <button type="button" data-step="1" aria-label="More stems">+</button>
-            </div>
-          </div>
-
-          <fieldset class="field">
-            <legend>Pay with</legend>
-            <div class="segmented">
-              <label><input type="radio" name="pay" value="card" checked><span>Card</span></label>
-              <label><input type="radio" name="pay" value="cash"><span>Cash</span></label>
-            </div>
-          </fieldset>
-
-          <div class="field">
-            <label for="pickup">Pickup</label>
-            <select id="pickup" name="pickup">
-              <option value="sat">Midtown market · Saturday</option>
-              <option value="sun">Central Sacramento market · Sunday</option>
-              <option value="farm">Farm pickup · Wed–Fri (Mar–Nov)</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="date">Pickup date</label>
-            <input id="date" name="date" type="date" required aria-describedby="date-hint">
-            <small id="date-hint" class="hint">At least 48 hours from now.</small>
-          </div>
-
-          <div class="total" aria-live="polite">
-            <span>Estimated total</span>
-            <strong id="total">$33.00</strong>
-            <small id="per-stem">12 stems × $2.75</small>
-          </div>
-
-          <button class="btn btn-block" type="submit">Request pre-order</button>
-          <p class="form-msg" id="order-msg" role="status"></p>
-        </form>
+          <h2>Build your own bunch</h2>
+          <p>Choose your stems and pickup day. From $3 a stem, less for 6 or more and for cash.</p>
+          <span class="btn">Start a pre-order →</span>
+        </a>
       </div>
     </section>
 
