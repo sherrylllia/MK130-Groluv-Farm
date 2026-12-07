@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Groluv Farm · Fresh-Cut Flowers from Elk Grove (Concept Redesign)</title>
+  <!-- SEO fix from the plan (Tactic 3): a real meta description with local keywords -->
+  <meta name="description" content="Groluv Farm is a family flower farm in Elk Grove, CA. Seasonal cut flowers, harvested the night before and hand-tied at Sacramento farmers markets. Pre-order 48 hours ahead for pickup.">
+  <meta name="theme-color" content="#5C2340">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="concept-bar" role="note">
+    Student concept redesign for MKTG 130 · not the official Groluv Farm site ·
+    <a href="https://www.groluvfarm.com/" target="_blank" rel="noopener">visit groluvfarm.com</a>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Groluv Farm, back to top">
+        <span class="logo-mark" data-bloom="mini" aria-hidden="true"></span>
+        <span>Groluv Farm</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#valentines">Valentine’s</a>
+        <a href="#build">Build a bunch</a>
+        <a href="#story">Our story</a>
+        <a href="#visit">Visit</a>
+        <a class="btn btn-small" href="#build">Pre-order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO: pickup days, place and the pre-order button sit above the fold (UX: Findable) -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Family flower farm · Elk Grove, CA</p>
+          <h1>Cut last night,<br><em>yours this morning.</em></h1>
+          <p class="lede">Seasonal stems, harvested the night before market and hand-tied that morning. Pre-order 48 hours ahead and pick up at the market or the farm.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#build">Pre-order a bunch</a>
+            <a class="btn btn-ghost" href="#visit">Find us this weekend</a>
+          </div>
+        </div>
+        <figure class="hero-art photo" data-photo="images/hero.jpg" aria-label="Fresh dahlias and zinnias">
+          <div class="bloom-field" aria-hidden="true">
+            <span data-bloom="dahlia" style="--s:1;   --x:18%; --y:22%; --c1:#C9708A; --c2:#E7B9C6"></span>
+            <span data-bloom="dahlia" style="--s:.7;  --x:62%; --y:12%; --c1:#E8A33D; --c2:#F6D58E"></span>
+            <span data-bloom="dahlia" style="--s:.85; --x:58%; --y:55%; --c1:#5C2340; --c2:#A2496F"></span>
+            <span data-bloom="dahlia" style="--s:.55; --x:12%; --y:66%; --c1:#F2E6DA; --c2:#FFFFFF"></span>
+            <span data-bloom="dahlia" style="--s:.45; --x:84%; --y:78%; --c1:#C9708A; --c2:#F3C7D3"></span>
+          </div>
+        </figure>
+      </div>
+      <div class="wrap">
+        <ul class="facts" aria-label="Where and when to find us">
+          <li><strong>Saturday</strong> Midtown Farmers Market · 20th &amp; K St · 8am–1pm</li>
+          <li><strong>Sunday</strong> Central Sacramento market · 8th &amp; W St · 8am–12pm</li>
+          <li><strong>Wed–Fri</strong> Farm pickup · 4:30–6:30pm (Mar–Nov)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- VALENTINE'S DROP (Tactic 2) -->
+    <section class="valentines" id="valentines" aria-labelledby="val-title">
+      <div class="wrap val-grid">
+        <div>
+          <p class="eyebrow light">Limited Valentine’s drop · concept offer</p>
+          <h2 id="val-title">The “You Are Loved” bunch</h2>
+          <p>Wrapped in our kraft paper, stamped <em>You Are Loved</em>. Grown twenty minutes away, for the people you love, or for yourself. Only a small run, so pre-order early.</p>
+          <ol class="val-steps">
+            <li><span>Feb 1</span>Early access for email subscribers</li>
+            <li><span>Feb 3</span>Open to everyone</li>
+            <li><span>Feb 11</span>Orders close</li>
+            <li><span>Feb 13–14</span>Pickup at both markets</li>
+          </ol>
+          <a class="btn btn-light" href="#join">Get 48-hour early access</a>
+        </div>
+        <div class="countdown-card">
+          <p class="cd-label" id="cd-label">Orders close in</p>
+          <div class="countdown" id="countdown" aria-live="polite">
+            <div><b data-cd="d">--</b><small>days</small></div>
+            <div><b data-cd="h">--</b><small>hours</small></div>
+            <div><b data-cd="m">--</b><small>min</small></div>
+          </div>
+          <p class="cd-note">Pickup Sat Feb 13 (Midtown) or Sun Feb 14 (Central)</p>
+          <span class="cd-bloom" data-bloom="dahlia" style="--s:1; --c1:#C9708A; --c2:#F3C7D3" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUILD YOUR BUNCH: live price with the real stem pricing -->
+    <section class="build" id="build" aria-labelledby="build-title">
+      <div class="wrap build-grid">
+        <div>
+          <p class="eyebrow">Pre-order · pickup only</p>
+          <h2 id="build-title">Build your own bunch</h2>
+          <p>Choose how many stems you want and where you’ll pick them up. We cut them the night before.</p>
+          <table class="price-table">
+            <caption class="sr-only">Stem prices</caption>
+            <thead><tr><th scope="col">Stems</th><th scope="col">Card</th><th scope="col">Cash</th></tr></thead>
+            <tbody>
+              <tr><td>1–5</td><td>$3.00 each</td><td>$2.75 each</td></tr>
+              <tr><td>6 or more</td><td>$2.75 each</td><td>$2.50 each</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <form class="order-card" id="order-form" novalidate>
+          <div class="field">
+            <label for="stems">Number of stems</label>
+            <div class="stepper">
+              <button type="button" data-step="-1" aria-label="Fewer stems">−</button>
+              <input id="stems" name="stems" type="number" inputmode="numeric" min="1" max="60" value="12">
+              <button type="button" data-step="1" aria-label="More stems">+</button>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend>Pay with</legend>
+            <div class="segmented">
+              <label><input type="radio" name="pay" value="card" checked><span>Card</span></label>
+              <label><input type="radio" name="pay" value="cash"><span>Cash</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="pickup">Pickup</label>
+            <select id="pickup" name="pickup">
+              <option value="sat">Midtown market · Saturday</option>
+              <option value="sun">Central Sacramento market · Sunday</option>
+              <option value="farm">Farm pickup · Wed–Fri (Mar–Nov)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="date">Pickup date</label>
+            <input id="date" name="date" type="date" required aria-describedby="date-hint">
+            <small id="date-hint" class="hint">At least 48 hours from now.</small>
+          </div>
+
+          <div class="total" aria-live="polite">
+            <span>Estimated total</span>
+            <strong id="total">$33.00</strong>
+            <small id="per-stem">12 stems × $2.75</small>
+          </div>
+
+          <button class="btn btn-block" type="submit">Request pre-order</button>
+          <p class="form-msg" id="order-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- STORY + CREDIBILITY (UX: Credible) -->
+    <section class="story" id="story" aria-labelledby="story-title">
+      <div class="wrap story-grid">
+        <figure class="story-photo photo" data-photo="images/story.jpg" aria-label="The grower in the field">
+          <div class="bloom-field" aria-hidden="true">
+            <span data-bloom="dahlia" style="--s:.9; --x:30%; --y:30%; --c1:#6F8F72; --c2:#B7CDB2"></span>
+            <span data-bloom="dahlia" style="--s:.6; --x:65%; --y:60%; --c1:#C9708A; --c2:#E7B9C6"></span>
+          </div>
+        </figure>
+        <div>
+          <p class="eyebrow">Our story</p>
+          <h2 id="story-title">A farm we learned from scratch</h2>
+          <p>Groluv is a woman-owned family farm in Elk Grove. Our grower learned to farm from the ground up, alongside her husband and father-in-law. Every bunch is harvested the night before market and arranged that morning, so it reaches you fresh.</p>
+          <p>Dahlias, lisianthus, zinnias, sunflowers and ranunculus, plus our best seller, the eucalyptus “stress relief” bunch. Each one goes home in kraft paper stamped <em>You Are Loved</em>.</p>
+          <ul class="stats">
+            <li><b>&lt;12 hrs</b><span>from field to market table</span></li>
+            <li><b>80%+</b><span>of US cut flowers are imported. Ours aren’t. <cite>Sierra Club, 2024</cite></span></li>
+            <li><b>100%</b><span>of Facebook reviewers recommend us <cite>8 reviews</cite></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 id="more-title" class="center">More ways to enjoy the farm</h2>
+        <div class="cards">
+          <article class="card"><span class="card-bloom" data-bloom="mini" style="--c1:#C9708A;--c2:#F3C7D3" aria-hidden="true"></span><h3>U-Pick</h3><p>Walk the rows and cut your own bunch in season.</p></article>
+          <article class="card"><span class="card-bloom" data-bloom="mini" style="--c1:#5C2340;--c2:#A2496F" aria-hidden="true"></span><h3>Simple Wedding</h3><p>Farm-grown flowers for small, personal weddings.</p></article>
+          <article class="card"><span class="card-bloom" data-bloom="mini" style="--c1:#6F8F72;--c2:#B7CDB2" aria-hidden="true"></span><h3>Photo sessions</h3><p>Book the flower field for a private photography session.</p></article>
+          <article class="card"><span class="card-bloom" data-bloom="mini" style="--c1:#E8A33D;--c2:#F6D58E" aria-hidden="true"></span><h3>Floral supplier</h3><p>Fresh local stems for florists and designers.</p></article>
+        </div>
+        <p class="center small">Booking details live on <a href="https://www.groluvfarm.com/" target="_blank" rel="noopener">groluvfarm.com</a>.</p>
+      </div>
+    </section>
+
+    <!-- UGC (Tactic 1) -->
+    <section class="ugc" aria-labelledby="ugc-title">
+      <div class="wrap">
+        <div class="ugc-head">
+          <div>
+            <p class="eyebrow">#groluv</p>
+            <h2 id="ugc-title">Tag your bunch, get a free stem</h2>
+            <p>Post your Groluv flowers and tag <a href="https://www.instagram.com/groluv/" target="_blank" rel="noopener">@groluv</a>. If we feature you, your next stem is on us.</p>
+          </div>
+          <a class="btn btn-ghost" href="https://www.instagram.com/groluv/" target="_blank" rel="noopener">Follow on Instagram</a>
+        </div>
+        <div class="ugc-grid">
+          <figure class="tile photo" data-photo="images/gallery-1.jpg"><span data-bloom="dahlia" style="--s:.8;--c1:#C9708A;--c2:#F3C7D3" aria-hidden="true"></span></figure>
+          <figure class="tile photo" data-photo="images/gallery-2.jpg"><span data-bloom="dahlia" style="--s:.8;--c1:#E8A33D;--c2:#F6D58E" aria-hidden="true"></span></figure>
+          <figure class="tile photo" data-photo="images/gallery-3.jpg"><span data-bloom="dahlia" style="--s:.8;--c1:#5C2340;--c2:#A2496F" aria-hidden="true"></span></figure>
+          <figure class="tile photo" data-photo="images/gallery-4.jpg"><span data-bloom="dahlia" style="--s:.8;--c1:#6F8F72;--c2:#B7CDB2" aria-hidden="true"></span></figure>
+          <figure class="tile photo" data-photo="images/gallery-5.jpg"><span data-bloom="dahlia" style="--s:.8;--c1:#F2E6DA;--c2:#FFFFFF" aria-hidden="true"></span></figure>
+          <figure class="tile photo" data-photo="images/gallery-6.jpg"><span data-bloom="dahlia" style="--s:.8;--c1:#C9708A;--c2:#E7B9C6" aria-hidden="true"></span></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMAIL LIST (Tactic 3) -->
+    <section class="join" id="join" aria-labelledby="join-title">
+      <div class="wrap join-inner">
+        <div>
+          <h2 id="join-title">Get first pick of what’s blooming</h2>
+          <p>A short note each month with what’s coming out of the field, plus early access to drops like Valentine’s. Join and your next stem is free.</p>
+        </div>
+        <form class="join-form" data-signup novalidate>
+          <label class="sr-only" for="join-name">First name</label>
+          <input id="join-name" name="name" type="text" placeholder="First name" autocomplete="given-name">
+          <label class="sr-only" for="join-email">Email</label>
+          <input id="join-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required>
+          <button class="btn btn-light" type="submit">Join the list</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- VISIT (UX: Findable) -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="eyebrow">Visit</p>
+          <h2 id="visit-title">Find us this weekend</h2>
+          <div class="tabs" role="tablist" aria-label="Market locations">
+            <button role="tab" aria-selected="true" aria-controls="map" data-map="Midtown Farmers Market, 20th and K St, Sacramento, CA">Saturday · Midtown</button>
+            <button role="tab" aria-selected="false" aria-controls="map" data-map="8th and W St, Sacramento, CA">Sunday · Central</button>
+          </div>
+          <dl class="hours">
+            <div><dt>Midtown Farmers Market</dt><dd>Saturdays, 8am–1pm · 20th &amp; K St, Sacramento</dd></div>
+            <div><dt>Central Sacramento Sunday market</dt><dd>Sundays, 8am–12pm · 8th &amp; W St, Sacramento</dd></div>
+            <div><dt>Farm pickup, Elk Grove</dt><dd>Wed–Fri, 4:30–6:30pm, March–November. See groluvfarm.com for details.</dd></div>
+          </dl>
+        </div>
+        <div class="map-wrap">
+          <iframe id="map" title="Map of the selected market" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Midtown%20Farmers%20Market%2C%2020th%20and%20K%20St%2C%20Sacramento%2C%20CA&amp;z=15&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <h2 id="faq-title" class="center">Good to know</h2>
+        <details><summary>Do you deliver?</summary><p>Not yet. All orders are pickup only, at the markets or the farm.</p></details>
+        <details><summary>How far ahead should I pre-order?</summary><p>At least 48 hours, so we can cut your stems the night before.</p></details>
+        <details><summary>Is cash cheaper?</summary><p>Yes. Stems are $2.75 each in cash ($2.50 for 6 or more), or $3.00 each by card ($2.75 for 6 or more).</p></details>
+        <details><summary>When is farm pickup open?</summary><p>Wednesday to Friday, 4:30–6:30pm, from March through November.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="logo light"><span class="logo-mark" data-bloom="mini" aria-hidden="true"></span><span>Groluv Farm</span></p>
+        <p>Family flower farm · Elk Grove, CA</p>
+        <p><a href="https://www.instagram.com/groluv/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/groluvfarm/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.groluvfarm.com/" target="_blank" rel="noopener">groluvfarm.com</a></p>
+      </div>
+      <p class="disclaimer">Student concept redesign by Hsuan-Ling Liang for MKTG 130, Sacramento State, Fall 2026. Not affiliated with or the official website of Groluv Farm. Forms on this page are demos and send no data.</p>
+    </div>
+  </footer>
+
+  <!-- Sign-up pop-up (Tactic 3) -->
+  <div class="popup" id="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title" hidden>
+    <div class="popup-card">
+      <button class="popup-close" aria-label="Close">×</button>
+      <span class="popup-bloom" data-bloom="dahlia" style="--s:.8;--c1:#C9708A;--c2:#F3C7D3" aria-hidden="true"></span>
+      <h2 id="popup-title">First pick of what’s blooming</h2>
+      <p>Join our monthly list and your next stem is free.</p>
+      <form data-signup novalidate>
+        <label class="sr-only" for="pop-email">Email</label>
+        <input id="pop-email" name="email" type="email" placeholder="you@email.com" required>
+        <button class="btn btn-block" type="submit">Get my free stem</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
